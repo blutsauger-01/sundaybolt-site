@@ -37,6 +37,12 @@ Visitor → Cloudflare (DNS only) → GitHub Pages ← auto-deployed from `main`
 - `<html lang>` is `en` on English pages and `zh-CN` on Chinese pages; each has its own localized `<title>` and `<meta name="description">`.
 - Shared styling lives in `styles.css` so EN/ZH never drift. Keep section ids (`#top`, `#play`, `#little-things`, `#ideas-at-home`) identical across languages.
 
+## Temporary: English homepage language switcher hidden
+
+- Per Lincoln's request (English-first publicly), the `EN / 中文` switcher on the English homepage (`index.html`) is temporarily hidden inside an HTML comment. `/zh/` keeps its switcher, and `hreflang` links stay in `<head>`.
+- Rule #1 bilingual parity remains in full effect: every content change must still be made in both `/` and `/zh/`.
+- The switcher will be re-enabled once Lincoln says so: remove the comment markers around `<div class="lang">` in `index.html`. The `styles.css` rule `.navright:has(.lang) .pill` then hides the pill on narrow screens again automatically. Until then, the switcher requirement and checklist item below apply to `/zh/` and to the English page once re-enabled.
+
 ## Pre-merge checklist
 
 - [ ] Bilingual parity: every content/JS change exists in both `/` and `/zh/`

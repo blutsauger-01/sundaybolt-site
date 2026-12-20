@@ -11,4 +11,4 @@
 :lang(zh-CN) .play h2,:lang(zh-CN) .more h2{letter-spacing:0;line-height:1.15}
 :lang(zh-CN) .eyebrow,:lang(zh-CN) .ticker{letter-spacing:1px}
 :lang(zh-CN) .intro,:lang(zh-CN) .play p,:lang(zh-CN) .tile p{line-height:1.8}
-@media(max-width:480px){.navright{gap:10px}.navright .pill{display:none}.logo{font-size:22px}.lang a{padding:9px 12px}}
+@media(max-width:480px){.navright{gap:10px}.navright:has(.lang) .pill{display:none}.logo{font-size:22px}.lang a{padding:9px 12px}}
